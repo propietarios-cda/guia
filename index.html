@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guía para inscribir tu lote en Castillo de Arena</title>
+<meta name="description" content="Guía no oficial, escrita por propietarios, para inscribir la compraventa de un lote después de terminar de pagarlo. Los ejemplos usan datos ficticios.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* Plan: documentación tipo wiki. Índice fijo a la izquierda, columna de lectura de ~70 caracteres.
+   Azul mar profundo como acento, arena solo para avisos. */
+:root{
+  --bg:#f4f6f7; --surface:#ffffff; --ink:#18262b; --muted:#566970; --line:#d5dde0;
+  --accent:#0c5a6b; --accent-soft:#e2eff2; --warn:#8a5a00; --warn-soft:#fbf1d9; --ok:#1d6b45; --ok-soft:#e1f2e8;
+  --display:"Bricolage Grotesque","Trebuchet MS",sans-serif; --body:"Source Sans 3","Segoe UI",Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;
+  --bg:#10191c; --surface:#182428; --ink:#e6eef0; --muted:#9fb1b7; --line:#2d3d42;
+  --accent:#6cc3d4; --accent-soft:#17343b; --warn:#f0c36a; --warn-soft:#3a2e12; --ok:#7ed3a4; --ok-soft:#16352a;}}
+:root[data-theme="dark"]{color-scheme:dark;
+  --bg:#10191c; --surface:#182428; --ink:#e6eef0; --muted:#9fb1b7; --line:#2d3d42;
+  --accent:#6cc3d4; --accent-soft:#17343b; --warn:#f0c36a; --warn-soft:#3a2e12; --ok:#7ed3a4; --ok-soft:#16352a;}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--body)}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;line-height:1.2;margin:0}
+a{color:var(--accent)} a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.shell{display:grid;grid-template-columns:250px minmax(0,1fr);gap:40px;max-width:1120px;margin:0 auto;padding:28px 20px 80px}
+.toc{position:sticky;top:20px;align-self:start;font-size:15px}
+.toc .brand{font:700 15px var(--display);letter-spacing:.02em;color:var(--accent);margin-bottom:14px}
+.toc ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px;border-left:2px solid var(--line)}
+.toc a{display:block;padding:5px 12px;color:var(--muted);text-decoration:none;margin-left:-2px;border-left:2px solid transparent}
+.toc a:hover{color:var(--ink);border-left-color:var(--accent)}
+main{min-width:0;display:flex;flex-direction:column;gap:44px}
+section{scroll-margin-top:20px;display:flex;flex-direction:column;gap:14px}
+section>p,section>ul,section>ol{max-width:70ch;margin:0}
+h2{font-size:26px;padding-bottom:8px;border-bottom:2px solid var(--line)}
+h3{font-size:19px;margin-top:6px}
+ul,ol{padding-left:22px} li{margin:4px 0}
+@media (max-width:820px){.shell{grid-template-columns:1fr;gap:20px}.toc{position:static}.toc ol{flex-direction:row;flex-wrap:wrap;border-left:0;gap:6px}.toc a{border:1px solid var(--line);border-radius:6px;margin:0;padding:3px 9px;background:var(--surface)}}
+</style>
+<div class="shell">
+<nav class="toc" aria-label="Índice">
+  <div class="brand">Castillo de Arena · Guía de inscripción</div>
+  <ol>
+    <li><a href="#resumen">Resumen</a></li>
+    <li><a href="#que-se-inscribe">Qué se inscribe</a></li>
+    <li><a href="#pasos">Paso a paso</a></li>
+    <li><a href="#documentos">Los 12 documentos</a></li>
+    <li><a href="#evidencias">Ordenar los vouchers</a></li>
+    <li><a href="#dificultades">Dificultades</a></li>
+    <li><a href="#correo">Correo modelo a GRV</a></li>
+    <li><a href="#contactos">Contactos</a></li>
+    <li><a href="#pendientes">Por confirmar</a></li>
+    <li><a href="#fuentes">Fuentes</a></li>
+  </ol>
+</nav>
+
+<main>
+
+<style>
+.head h1{font-size:clamp(30px,5vw,42px)}
+.head .lede{font-size:19px;color:var(--muted);max-width:62ch;margin:10px 0 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;font-size:14px}
+.chip{display:inline-block;padding:2px 10px;border-radius:999px;font-weight:600;font-size:13px;white-space:nowrap}
+.chip.done{background:var(--ok-soft);color:var(--ok)} .chip.doc{background:var(--accent-soft);color:var(--accent)} .chip.open{background:var(--warn-soft);color:var(--warn)}
+.note{border-left:4px solid var(--accent);background:var(--accent-soft);padding:12px 16px;border-radius:0 8px 8px 0;max-width:70ch}
+.note.warn{border-left-color:var(--warn);background:var(--warn-soft)}
+.note p{margin:0}
+</style>
+<header class="head">
+  <h1>Guía para inscribir tu lote en Castillo de Arena</h1>
+  <p class="lede">Qué hacer después de pagar la última cuota: los documentos que hay que pedir, dónde se tramita cada uno y los tropiezos que conviene evitar. Escrita por una propietaria para los vecinos que vienen detrás.</p>
+  <div class="meta">
+    <span class="chip doc">Actualizada el 30 de diciembre de 2026</span>
+    <span class="chip open">Guía en construcción: los pasos 4 a 8 aún no se han recorrido</span>
+  </div>
+</header>
+
+<section id="resumen">
+  <h2>Resumen</h2>
+  <p>Terminar de pagar no deja el lote a tu nombre en Registros Públicos. Para eso hay que elevar la compraventa a escritura pública en una notaría e inscribirla en Sunarp. El trámite lo hace cada propietario por su cuenta, con documentos que entrega GRV y otros que se gestionan en la Municipalidad Distrital de Culebras.</p>
+  <ul>
+    <li><strong>GRV entrega:</strong> las minutas, la constancia de no adeudo, las boletas y los documentos de sus representantes.</li>
+    <li><strong>Tú reúnes:</strong> las constancias de todos tus pagos, tu DNI y los documentos municipales.</li>
+    <li><strong>La notaría:</strong> prepara la escritura pública y presenta el título a Registros.</li>
+  </ul>
+  <div class="note warn"><p><strong>Esta guía no es asesoría legal.</strong> Recoge el comunicado de GRV, lo conversado entre propietarios y la experiencia de una persona. Confirma cada requisito con GRV, con la notaría y con la municipalidad antes de pagar o firmar.</p></div>
+  <p>Cada dato lleva una marca que indica de dónde sale:</p>
+  <p><span class="chip done">Comprobado</span> lo hizo quien escribe esta guía. <span class="chip doc">Según comunicado</span> lo dice GRV en su comunicado. <span class="chip open">Por confirmar</span> viene de conversaciones o no se ha verificado.</p>
+</section>
+
+<section id="que-se-inscribe">
+  <h2>Qué se inscribe</h2>
+  <p><span class="chip doc">Según comunicado</span> Lo que se inscribe es la compraventa de las <strong>acciones y derechos</strong> vinculados a tu lote y tu participación en las áreas comunes del Club Condominio de Playa Castillo de Arena. No es un lote independizado con partida propia.</p>
+  <ul>
+    <li><strong>Dónde:</strong> Registro de Propiedad Inmueble de la Oficina Registral de Casma.</li>
+    <li><strong>Sobre qué partida:</strong> la Partida Registral N° 11035721.</li>
+  </ul>
+  <p><span class="chip open">Por confirmar</span> Varios propietarios comentan que, al tratarse de acciones y derechos, los bancos no lo aceptan como garantía para un crédito hipotecario. La independización depende de la habilitación urbana del condominio, que la Junta Directiva está gestionando. Según la Junta, a mediados de 2026 había 59 lotes inscritos.</p>
+</section>
+
+<style>
+.steps{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:12px;counter-reset:s 0;max-width:none}
+.steps>li{counter-increment:s;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 18px 16px 62px;position:relative;margin:0}
+.steps>li::before{content:counter(s);position:absolute;left:16px;top:16px;width:32px;height:32px;border-radius:50%;background:var(--accent);color:var(--surface);font:700 16px/32px var(--display);text-align:center}
+.steps h3{margin:0 0 4px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.steps p,.steps ul{margin:6px 0 0;max-width:66ch}
+.where{font-size:15px;color:var(--muted)}
+</style>
+<section id="pasos">
+  <h2>Paso a paso</h2>
+  <ol class="steps">
+    <li>
+      <h3>Cuadra tus pagos con GRV <span class="chip done">Comprobado</span></h3>
+      <p class="where">Con tu ejecutivo de GRV</p>
+      <p>Pide a GRV el cuadro de cuotas pagadas y pendientes de tu lote. Trae fecha, monto, número de operación y boleta de cada pago, y sirve de índice para todo lo demás. Confirma que el saldo es cero.</p>
+    </li>
+    <li>
+      <h3>Reúne las constancias de todos tus pagos <span class="chip done">Comprobado</span></h3>
+      <p class="where">En tu correo y en tu banco</p>
+      <p>GRV las llama constancias de abono; el comunicado, medios de pago. Son los vouchers del banco de cada pago, desde la separación y la cuota inicial hasta la última cuota. Te las piden en la municipalidad y en la notaría. La sección <a href="#evidencias">Ordenar los vouchers</a> explica cómo dejarlas listas.</p>
+    </li>
+    <li>
+      <h3>Escribe a GRV: envía los vouchers y pide los documentos <span class="chip done">Comprobado</span></h3>
+      <p class="where">Por correo, a los contactos del comunicado</p>
+      <p>En un solo correo adjunta tus constancias y solicita la minuta primigenia, la minuta aclaratoria, la constancia de no adeudo y las boletas en físico. Indica la dirección donde quieres recibirlas. Hay un <a href="#correo">correo modelo</a> más abajo.</p>
+      <ul>
+        <li><span class="chip doc">Según comunicado</span> La minuta aclaratoria llega hasta 20 días hábiles después de tu pedido por correo.</li>
+        <li><span class="chip doc">Según comunicado</span> El costo del envío lo paga cada propietario.</li>
+      </ul>
+    </li>
+    <li>
+      <h3>Descarga los documentos de la vendedora <span class="chip doc">Según comunicado</span></h3>
+      <p class="where">Enlace incluido en el comunicado de GRV</p>
+      <p>GRV comparte una carpeta con las copias literales de los predios, las vigencias de poder y los documentos de identidad de sus representantes legales. El enlace está en la primera página del comunicado.</p>
+    </li>
+    <li>
+      <h3>Haz los trámites municipales <span class="chip doc">Según comunicado</span></h3>
+      <p class="where">Municipalidad Distrital de Culebras</p>
+      <ul>
+        <li>Liquidación del impuesto de alcabala.</li>
+        <li>HR y PR del lote, los estacionamientos y la participación en áreas comunes, desde el año de la transferencia.</li>
+        <li>Pago del impuesto predial desde el año de la transferencia.</li>
+        <li>Constancia de no adeudo del impuesto predial.</li>
+      </ul>
+    </li>
+    <li>
+      <h3>Firma la escritura pública <span class="chip doc">Según comunicado</span></h3>
+      <p class="where">En una notaría</p>
+      <p>Lleva los <a href="#documentos">12 documentos</a>. La notaría eleva la minuta a escritura pública. GRV sugiere una notaría que ya conoce el proceso; figura en <a href="#contactos">Contactos</a>.</p>
+    </li>
+    <li>
+      <h3>Inscripción en Registros Públicos <span class="chip doc">Según comunicado</span></h3>
+      <p class="where">Oficina Registral de Casma</p>
+      <p>La notaría presenta el parte notarial a Sunarp. El registrador puede inscribir la compraventa o hacer observaciones si falta algún requisito.</p>
+    </li>
+    <li>
+      <h3>Verifica y avisa a la Junta <span class="chip open">Por confirmar</span></h3>
+      <p class="where">Sunarp y Junta Directiva</p>
+      <p>Pide una copia de la partida para comprobar que la inscripción quedó hecha. Completa el formulario de la Junta Directiva: les sirve saber quién ya pagó y quién ya inscribió para la gestión de la habilitación urbana.</p>
+    </li>
+  </ol>
+</section>
+
+<style>
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:15.5px;min-width:560px}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:700 13px var(--body);text-transform:uppercase;letter-spacing:.04em;color:var(--muted);background:var(--bg)}
+tr:last-child td{border-bottom:0}
+td.n{font-variant-numeric:tabular-nums;color:var(--muted);width:36px}
+td.c{width:44px;text-align:center} td.c input{width:20px;height:20px;accent-color:var(--accent);cursor:pointer}
+.who{font-weight:600;white-space:nowrap}
+.progress{font-size:15px;color:var(--muted)}
+td.when{white-space:nowrap;font-weight:600}
+</style>
+<section id="documentos">
+  <h2>Los 12 documentos para la notaría</h2>
+  <p><span class="chip doc">Según comunicado</span> Es la lista del comunicado de GRV del 1 de octubre de 2025. La columna de quién lo consigue es una lectura de esa lista. Puedes marcar lo que ya tienes; las marcas se guardan solo en tu navegador.</p>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th scope="col">Listo</th><th scope="col">N°</th><th scope="col">Documento</th><th scope="col">Quién lo consigue</th></tr></thead>
+    <tbody id="docs">
+      <tr><td class="c"><input type="checkbox" id="d1" aria-label="Documento 1 listo"></td><td class="n">1</td><td>Minuta de compraventa primigenia, firmada y autorizada por abogado</td><td class="who">GRV, en físico</td></tr>
+      <tr><td class="c"><input type="checkbox" id="d2" aria-label="Documento 2 listo"></td><td class="n">2</td><td>Minuta aclaratoria de compraventa, de corresponder</td><td class="who">GRV, por pedido</td></tr>
+      <tr><td class="c"><input type="checkbox" id="d3" aria-label="Documento 3 listo"></td><td class="n">3</td><td>Medios de pago del precio de venta, y boletas o facturas emitidas por la vendedora</td><td class="who">Tú y GRV</td></tr>
+      <tr><td class="c"><input type="checkbox" id="d4" aria-label="Documento 4 listo"></td><td class="n">4</td><td>DNI de los compradores</td><td class="who">Tú</td></tr>
+      <tr><td class="c"><input type="checkbox" id="d5" aria-label="Documento 5 listo"></td><td class="n">5</td><td>Copia literal de separación de patrimonios del comprador, de corresponder</td><td class="who">Tú</td></tr>
+      <tr><td class="c"><input type="checkbox" id="d6" aria-label="Documento 6 listo"></td><td class="n">6</td><td>DNI del representante legal de la vendedora</td><td class="who">GRV, por enlace</td></tr>
+      <tr><td class="c"><input type="checkbox" id="d7" aria-label="Documento 7 listo"></td><td class="n">7</td><td>Copia literal o vigencia de poder del representante legal de la vendedora</td><td class="who">GRV, por enlace</td></tr>
+      <tr><td class="c"><input type="checkbox" id="d8" aria-label="Documento 8 listo"></td><td class="n">8</td><td>Copia literal o CRI de la Partida Registral N° 11035721 (Oficina Registral de Casma)</td><td class="who">GRV, por enlace</td></tr>
+      <tr><td class="c"><input type="checkbox" id="d9" aria-label="Documento 9 listo"></td><td class="n">9</td><td>Liquidación del impuesto de alcabala</td><td class="who">Tú, en Culebras</td></tr>
+      <tr><td class="c"><input type="checkbox" id="d10" aria-label="Documento 10 listo"></td><td class="n">10</td><td>HR y PR del lote, estacionamientos y áreas comunes, desde el año de la transferencia</td><td class="who">Tú, en Culebras</td></tr>
+      <tr><td class="c"><input type="checkbox" id="d11" aria-label="Documento 11 listo"></td><td class="n">11</td><td>Pago del impuesto predial desde el año de la transferencia</td><td class="who">Tú, en Culebras</td></tr>
+      <tr><td class="c"><input type="checkbox" id="d12" aria-label="Documento 12 listo"></td><td class="n">12</td><td>Constancia de no adeudo del impuesto predial</td><td class="who">Tú, en Culebras</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="progress" id="progress" aria-live="polite">0 de 12 documentos listos</p>
+  <p><span class="chip open">Por confirmar</span> El comunicado habla de HR, PR y predial hasta el año 2025 porque se emitió ese año. Pregunta en la municipalidad si ya corresponde incluir los años siguientes.</p>
+</section>
+
+<style>
+code{font:500 14.5px ui-monospace,Consolas,monospace;background:var(--accent-soft);padding:1px 6px;border-radius:4px;overflow-wrap:anywhere}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.card h3{margin:0 0 6px;font-size:17px} .card p{margin:0;font-size:16px}
+</style>
+<section id="evidencias">
+  <h2>Ordenar los vouchers <span class="chip done">Comprobado</span></h2>
+  <p>Esta es la parte que más tiempo toma. Con decenas de cuotas a lo largo de varios años, los pagos quedan repartidos entre bancos, formatos de correo y aplicaciones distintas. Este método dejó todo cuadrado contra el registro de GRV.</p>
+
+  <h3>1. Un PDF por pago</h3>
+  <p>Busca en tu correo la constancia que el banco envió por cada pago y guárdala como PDF.</p>
+
+  <h3>2. Un nombre que diga todo</h3>
+  <p>Con este formato los archivos quedan ordenados por fecha y se pueden cotejar sin abrirlos:</p>
+  <p><code>V01-Banco-NúmeroDeOperación-DD-MM-AAAA.pdf</code></p>
+  <p>Ejemplo con datos ficticios: <code>V07-BCP-00123456-15-03-2021.pdf</code> sería el séptimo pago, hecho desde el BCP, con operación 00123456, el 15 de marzo de 2021.</p>
+
+  <h3>3. Un documento índice</h3>
+  <p>Una tabla con todos los pagos del más antiguo al más reciente: cuota según GRV, fecha, voucher, banco, número de operación del banco, número de operación de GRV, boleta y monto. La suma debe coincidir con el total del cuadro de GRV.</p>
+  <div class="tablewrap">
+  <table>
+    <caption style="caption-side:top;text-align:left;padding:8px 12px;font-size:14px;color:var(--muted)">Ejemplo con datos ficticios</caption>
+    <thead><tr><th scope="col">Cuota</th><th scope="col">Fecha</th><th scope="col">Voucher</th><th scope="col">Banco</th><th scope="col">Operación banco</th><th scope="col">Operación GRV</th><th scope="col">Boleta</th><th scope="col">Monto</th></tr></thead>
+    <tbody>
+      <tr><td>Inicial</td><td>10/01/2021</td><td>V01</td><td>BCP</td><td>00100200</td><td>0100200</td><td>B001-0000101</td><td>US$ 3,000.00</td></tr>
+      <tr><td>1</td><td>15/02/2021</td><td>V02</td><td>BCP</td><td>00123456</td><td>0123456</td><td>B001-0000145</td><td>US$ 500.00</td></tr>
+      <tr><td>2</td><td>15/03/2021</td><td>V03</td><td>Scotiabank</td><td>784.000.111.2222</td><td>4001122</td><td>B001-0000189</td><td>US$ 500.00</td></tr>
+      <tr><td>3</td><td>16/04/2021</td><td>V04</td><td>BCP</td><td>00456789</td><td>0456789</td><td>B001-0000230</td><td>US$ 500.00</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h3>4. Revisión cruzada</h3>
+  <p>Antes de enviar, comprueba en cada PDF cuatro cosas: número de operación, fecha, monto y que el destino sea el condominio.</p>
+
+  <h3>Cómo buscar en Gmail</h3>
+  <div class="cards">
+    <div class="card"><h3>Por fechas</h3><p><code>after:2021/03/13 before:2021/03/17</code> muestra los correos de esos días (fechas de ejemplo). Deja un día de margen a cada lado.</p></div>
+    <div class="card"><h3>Por monto</h3><p>El monto de la cuota entre comillas, por ejemplo <code>"500.00"</code> si esa fuera tu cuota, reúne casi todos los pagos de una vez.</p></div>
+    <div class="card"><h3>Por destino</h3><p>Los pagos aparecen como Condominio de Playa El Castillo, Condominio El Castillo o FID Condominio Castillo, según el año.</p></div>
+    <div class="card"><h3>Por número de operación</h3><p>El número entre comillas lleva directo al correo de ese pago.</p></div>
+  </div>
+</section>
+
+<style>
+.issues{display:flex;flex-direction:column;gap:10px}
+.issue{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--warn);border-radius:0 10px 10px 0;padding:12px 16px}
+.issue h3{margin:0 0 4px;font-size:17px}
+.issue p{margin:0;max-width:68ch} .issue p+p{margin-top:4px}
+.issue .fix::before{content:"Cómo se resolvió: ";font-weight:700;color:var(--ok)}
+</style>
+<section id="dificultades">
+  <h2>Dificultades y cómo se resolvieron <span class="chip done">Comprobado</span></h2>
+  <p>Lo que tomó más tiempo del esperado en un caso real, para que no te pase igual.</p>
+  <div class="issues">
+    <div class="issue"><h3>No sabía que debía enviar todos los vouchers</h3><p>Pensé que bastaba con pedir las minutas y que GRV ya tenía mis pagos por las constancias que ellos mismos me enviaban.</p><p class="fix">GRV pide las constancias de abono de todos los pagos, porque la municipalidad y la notaría las exigen. Hay que enviarlas en el mismo correo en que se piden los documentos.</p></div>
+    <div class="issue"><h3>Los vouchers no estaban guardados en un solo lugar</h3><p>Las constancias estaban repartidas entre correos y capturas de pantalla. Hubo que reunirlas de nuevo desde el correo.</p><p class="fix">Una carpeta única con un PDF por pago y un documento índice. Lo ideal es armarla desde la primera cuota.</p></div>
+    <div class="issue"><h3>El número de operación de GRV no siempre es el del banco</h3><p>En varios pagos cambia el primer dígito, y en las transferencias desde otro banco GRV registra una numeración distinta.</p><p class="fix">Cotejar por fecha y monto. Guardar ambos números en el documento índice.</p></div>
+    <div class="issue"><h3>Las fechas difieren uno o dos días</h3><p>En transferencias interbancarias, la fecha de la constancia, la del correo y la que registra GRV no siempre coinciden.</p><p class="fix">Poner en el nombre del archivo la fecha que aparece dentro del PDF y anotar aparte la de GRV.</p></div>
+    <div class="issue"><h3>GRV tarda en responder</h3><p>Otros propietarios comentan que no les contestan llamadas ni mensajes.</p><p class="fix">Escribir por correo a los dos contactos del comunicado a la vez, para que quede registro de la fecha del pedido.</p></div>
+  </div>
+</section>
+
+<style>
+.mail{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 18px;white-space:pre-wrap;font-size:16px;line-height:1.55;max-width:74ch;margin:0;font-family:var(--body);overflow-wrap:anywhere}
+.btn{align-self:flex-start;font:600 15px var(--body);color:var(--surface);background:var(--accent);border:0;border-radius:8px;padding:9px 16px;cursor:pointer}
+.btn:hover{filter:brightness(1.1)}
+.copied{font-size:15px;color:var(--ok);min-height:1.4em}
+</style>
+<section id="correo">
+  <h2>Correo modelo a GRV</h2>
+  <p>Reemplaza lo que está entre corchetes. Adjunta el documento índice y la carpeta de vouchers comprimida en ZIP.</p>
+  <pre class="mail" id="mailtext">Asunto: Lote [N°] Castillo de Arena (Kardex [N°]) - Constancias de abono y solicitud de documentos para inscripción
+
+Estimados:
+
+Les envío las constancias de abono de todos los pagos de mi terreno, Lote [N°] del Condominio de Playa Castillo de Arena, desde la separación y la cuota inicial hasta la última cuota.
+
+Adjunto:
+1. Documento con el resumen de los pagos ordenados por cuota, con fecha, banco, número de operación, boleta y monto.
+2. Carpeta comprimida con las constancias bancarias en PDF.
+
+Asimismo, solicito los documentos para la elevación a escritura pública e inscripción de la compraventa, de acuerdo con su comunicado:
+- Minuta de Compraventa primigenia, firmada y autorizada por abogado.
+- Minuta Aclaratoria de Compraventa.
+- Constancia de no adeudo.
+- Boletas de venta en físico.
+
+Dirección para el envío de los documentos en físico: [dirección completa]
+Teléfono de contacto: [celular]
+
+Agradeceré confirmar la recepción de este correo y de los adjuntos, e indicarme si falta algún documento de mi parte.
+
+Saludos cordiales,
+[Nombre completo]
+[DNI]</pre>
+  <button class="btn" id="copybtn" type="button">Copiar el correo</button>
+  <div class="copied" id="copied" role="status"></div>
+</section>
+
+<style>
+.contacts{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.contact{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.contact .role{font:700 12.5px var(--body);text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+.contact h3{margin:2px 0 6px;font-size:18px}
+.contact p{margin:0;font-size:16px;overflow-wrap:anywhere}
+.contact.todo{border-style:dashed;border-color:var(--warn)}
+</style>
+<section id="contactos">
+  <h2>Contactos</h2>
+  <div class="contacts">
+    <div class="contact"><div class="role">GRV · documentación</div><h3>Joaquín Bustamante</h3><p>j.bustamantew@grvcorp.com</p></div>
+    <div class="contact"><div class="role">GRV · documentación</div><h3>César Ayala</h3><p>c.ayala@grvcorp.com</p></div>
+    <div class="contact"><div class="role">Notaría sugerida por GRV</div><h3>Notaría Jorge Velarde Sussoni</h3><p>Dr. Andy Vicente Marín. Calle Juan del Carpio 249, 2do piso, San Isidro, Lima.</p></div>
+    <div class="contact"><div class="role">Trámites municipales</div><h3>Municipalidad Distrital de Culebras</h3><p>Alcabala, HR y PR, impuesto predial y constancia de no adeudo.</p></div>
+    <div class="contact"><div class="role">Registro</div><h3>Oficina Registral de Casma</h3><p>Registro de Propiedad Inmueble, Partida N° 11035721.</p></div>
+    <div class="contact todo"><div class="role">Abogado que asesoró este caso</div><h3>Por completar</h3><p>Falta agregar el nombre y la forma de contacto.</p></div>
+  </div>
+  <p><span class="chip doc">Según comunicado</span> Los celulares de los contactos de GRV y el enlace a la carpeta de documentos están en el comunicado que GRV envió a los propietarios. <span class="chip open">Por confirmar</span> Otros propietarios indican que el primer contacto debe ser el vendedor que te atendió.</p>
+</section>
+
+<section id="pendientes">
+  <h2>Por confirmar</h2>
+  <p>Preguntas que esta guía todavía no responde, con quién se resuelven y para cuándo se espera tener la respuesta. Las fechas son tentativas. Si ya pasaste por alguna, tu dato ayuda a completarla.</p>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th scope="col">N°</th><th scope="col">Pregunta</th><th scope="col">Con quién se confirma</th><th scope="col">Fecha tentativa</th><th scope="col">Estado</th></tr></thead>
+    <tbody>
+      <tr><td class="n">1</td><td>Hasta qué año hay que presentar los formularios municipales (HR y PR) y el pago del impuesto predial: solo hasta 2025, como dice el comunicado, o también los años siguientes.</td><td>Municipalidad Distrital de Culebras</td><td class="when">Enero de 2027</td><td><span class="chip open">Pendiente</span></td></tr>
+      <tr><td class="n">2</td><td>Si los trámites en Culebras se pueden hacer a distancia o por un tercero.</td><td>Municipalidad Distrital de Culebras</td><td class="when">Enero de 2027</td><td><span class="chip open">Pendiente</span></td></tr>
+      <tr><td class="n">3</td><td>Costos notariales y registrales.</td><td>Notaría</td><td class="when">Enero de 2027</td><td><span class="chip open">Pendiente</span></td></tr>
+      <tr><td class="n">4</td><td>Cuánto se paga de alcabala y cómo lo calcula la municipalidad. Como referencia general, el impuesto es el 3% del valor de la transferencia que exceda 10 UIT.</td><td>Municipalidad Distrital de Culebras</td><td class="when">Febrero de 2027</td><td><span class="chip open">Pendiente</span></td></tr>
+      <tr><td class="n">5</td><td>Cuánto demora la inscripción en la Oficina Registral de Casma.</td><td>Notaría y Sunarp</td><td class="when">Marzo de 2027</td><td><span class="chip open">Pendiente</span></td></tr>
+      <tr><td class="n">6</td><td>Cómo avanza la habilitación urbana y qué cambia para quienes ya inscribieron.</td><td>Junta Directiva</td><td class="when">Sin fecha</td><td><span class="chip open">Pendiente</span></td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section id="fuentes">
+  <h2>Fuentes</h2>
+  <ul>
+    <li>Comunicado de Condominio de Playa El Castillo S.A.C. a los propietarios sobre la inscripción de la compraventa, fechado el 1 de octubre de 2025.</li>
+    <li>Conversaciones entre propietarios y con la Junta Directiva, de julio y agosto de 2026.</li>
+    <li>Experiencia de una propietaria al preparar su expediente. Los ejemplos de nombres de archivo, fechas, montos y números de operación son ficticios.</li>
+    <li><a href="https://www.gob.pe/institucion/sunarp/noticias/1069405-sunarp-registra-la-compraventa-de-tu-predio-accede-al-credito-y-protege-tu-propiedad">Sunarp: registra la compraventa de tu predio</a>, para los pasos generales de inscripción.</li>
+  </ul>
+</section>
+
+<footer style="border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:.95rem;max-width:70ch">
+  <p style="margin:0"><strong>Guía no oficial.</strong> La escribieron propietarios para ayudar a otros propietarios. No es un sitio del condominio, de la constructora ni de la notaría, y no reemplaza la asesoría de un abogado o notario. Confirma siempre los requisitos y costos con ellos antes de hacer un trámite.</p>
+</footer>
+
+</main>
+</div>
+
+<script>
+(function(){
+  var KEY='cda-guia-docs-v1', boxes=[].slice.call(document.querySelectorAll('#docs input[type=checkbox]')), out=document.getElementById('progress');
+  function count(){var n=boxes.filter(function(b){return b.checked}).length; out.textContent=n+' de '+boxes.length+' documentos listos';}
+  try{var saved=JSON.parse(localStorage.getItem(KEY)||'{}'); boxes.forEach(function(b){if(saved[b.id])b.checked=true});}catch(e){}
+  count();
+  boxes.forEach(function(b){b.addEventListener('change',function(){
+    count();
+    try{var s={}; boxes.forEach(function(x){if(x.checked)s[x.id]=1}); localStorage.setItem(KEY,JSON.stringify(s));}catch(e){}
+  });});
+  var btn=document.getElementById('copybtn'), msg=document.getElementById('copied');
+  btn.addEventListener('click',function(){
+    var text=document.getElementById('mailtext').textContent;
+    function ok(){msg.textContent='Correo copiado. Pégalo en tu programa de correo.';}
+    function fail(){msg.textContent='No se pudo copiar. Selecciona el texto y cópialo a mano.';}
+    try{navigator.clipboard.writeText(text).then(ok,fail);}catch(e){fail();}
+  });
+})();
+</script>
+</body>
+</html>
